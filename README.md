@@ -3,7 +3,7 @@
 # ESISO Linux-Helfer
 
 **Linux Mint on the MacBook 12" (2017, MacBook10,1): sound, suspend, touchpad and more, set up with one click.**
-Interface in English and German, manual in German.
+Interface and manual in English and German.
 
 ![Hauptfenster](bilder/fenster.png)
 
@@ -47,7 +47,7 @@ Ein grafisches Programm, das unter Linux Mint prüft und einrichtet, was das Mac
 - Prüfung vor dem Neustart nach einem Kernel-Update
 - Schutz des Starteintrags nach einem PRAM-Reset
 - Anleitung in einfachen Worten und ein Fragezeichen neben jeder Funktion
-- Oberfläche auf Deutsch und Englisch
+- Oberfläche und Handbuch auf Deutsch und Englisch
 - Sicherung auf USB oder NAS (neu, das Zurückspielen eines ganzen Systems ist noch nicht erprobt)
 
 **Getestet nur auf dem MacBook 12" (2017) mit Linux Mint 22.x und 27.** Andere Modelle sind nicht geprüft.
