@@ -5,7 +5,9 @@
 **Linux Mint on the MacBook 12" (2017, MacBook10,1): sound, suspend, touchpad and more, set up with one click.**
 Interface and manual in English and German.
 
-![Hauptfenster](bilder/fenster.png)
+![Main window / Hauptfenster](bilder/fenster.png)
+
+<img src="bilder/willkommen.png" width="560" alt="Welcome page / Willkommensseite">
 
 ## English
 
@@ -22,6 +24,8 @@ A small graphical tool that checks and sets up what Linux Mint needs on this mac
 - Backup to USB or NAS (new, restoring a full system has not been proven yet)
 
 **Tested only on a MacBook 12" (2017) with Linux Mint 22.x and 27.** Other models are untested.
+
+**Known issue:** seen on one MacBook so far: when running on battery, the screen may flicker briefly at irregular intervals. The cause is still being looked for, and it may be that single device. If you see it too, please [open an issue](../../issues).
 
 **Liability:** This tool exists to keep a MacBook 12" (2017) in use. It is not intended for production environments. Use entirely at your own risk. All liability and warranty of ESISO is fully excluded, in particular for data loss, damage to the device or system, downtime and consequential damage. The only exception is what the law makes mandatory. Back up all data before use.
 
@@ -51,6 +55,8 @@ Ein grafisches Programm, das unter Linux Mint prüft und einrichtet, was das Mac
 - Sicherung auf USB oder NAS (neu, das Zurückspielen eines ganzen Systems ist noch nicht erprobt)
 
 **Getestet nur auf dem MacBook 12" (2017) mit Linux Mint 22.x und 27.** Andere Modelle sind nicht geprüft.
+
+**Bekanntes Problem:** Bisher an einem MacBook beobachtet: Im Akkubetrieb kann der Bildschirm in unregelmäßigen Abständen kurz flackern. Die Ursache wird noch gesucht, es kann auch an diesem einen Gerät liegen. Wer es auch hat, bitte unter [Issues](../../issues) melden.
 
 **Haftung:** Der Helfer dient nur dazu, ein MacBook 12" (2017) weiter zu verwenden. Er ist nicht für produktive Umgebungen gedacht. Verwendung ausschließlich auf eigene Gefahr. Jede Haftung und Gewährleistung von ESISO ist gänzlich ausgeschlossen, insbesondere für Datenverlust, Schäden an Gerät oder System, Ausfälle und Folgeschäden. Ausgenommen ist nur, was das Gesetz zwingend vorschreibt. Vor der Verwendung alle Daten sichern.
 
